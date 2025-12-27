@@ -1,0 +1,3 @@
+WORLD_SIZE = 100
+EMPTY = 0
+FOOD = 1
